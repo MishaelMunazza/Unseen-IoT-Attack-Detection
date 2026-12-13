@@ -1,0 +1,20 @@
+The project requires the following Python libraries:
+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- xgboost
+
+All dependencies are listed in the `requirements.txt` file.
+
+### Install Dependencies
+
+Run the following command in your terminal:
+
+```bash
+pip install -r requirements.txt
+```
+
+This command installs all the required libraries automatically.
