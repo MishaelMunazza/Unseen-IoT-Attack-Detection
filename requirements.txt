@@ -1,0 +1,8 @@
+# For downloading our project, libraries need to be installed to run the notebook:
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
